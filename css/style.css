@@ -1,0 +1,123 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue !important;
+    color: #202b38;
+    margin: 0;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #071b2e !important;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #22d3b6 !important;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-link {
+    color: rgb(35, 166, 162) !important;
+}
+
+.nav-link:hover {
+    color: #22d3b6 !important;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+/* News cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #071b2e;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #087e72;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #065f56;
+}
+
+.btn-dark {
+    background-color: #071b2e;
+}
+
+/* Forms */
+.form-control {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #087e72;
+    box-shadow: 0 0 5px rgba(8,126,114,0.3);
+}
+
+/* Login and register */
+.auth-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgb(109, 118, 122);
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(11, 183, 222, 0.851);
+}
+
+/* Admin dashboard */
+.table {
+    background-color: rgb(32, 18, 132);
+}
+
+.table th {
+    background-color: #071b2e;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #071b2e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .auth-container {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}
