@@ -1,4 +1,4 @@
-# THE TECH UPDATES – News Application
+# THE TECH UPDATES – News Application (MID - TERM)
 
 ## Student Details
 
